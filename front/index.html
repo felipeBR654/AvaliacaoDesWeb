@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Estoque</title>
+    <link rel="stylesheet" href="styles/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Controle de Estoque</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Movimentacao</h2>
+            <input type="hidden" id="id">
+
+            <label for="produto">produto</label>
+            <input type="text" id="produto" placeholder="Nome do produto">
+
+            <label for="tipo">tipo</label>
+            <select id="tipo">
+                <option value="E">entreda</option>
+                <option value="S">Saida</option>
+            </select>
+
+            <label for="quantidade">responsavel</label>
+            <input type="text" id="responsavel">
+
+            <button id="btnSalvar">Salvar</button>
+            <button id="btnBuscar">Buscar todos</button>
+            
+        </section>
+        <section>
+            <h2>listar</h2>
+            <table>
+                <thead>
+                    
+                </thead>
+            </table>
+        </section>
+    </main>
+</body>
+</html>
